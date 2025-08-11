@@ -17,6 +17,6 @@ Após a instalação do raylib basta clonar este repositório e em seguida execu
 
 ```bash
 git clone https://github.com/eujandergois/rlib-starter.git # clona este repositório
-
-.\run.bat # executa o script assumindo que esta na raiz do projeto clonado
+cd rlib-starter # entra na pasta
+.\run.bat # executa o script de execução
 ```
